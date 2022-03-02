@@ -1,20 +1,17 @@
 ## INTRODUCTION
 
-Phyre is an app that replaces your everyday wallet. It saves you fees and time.
-
-Phyre is a _digital wallet_ app for iOS devices. Phyre is a mobile app that turns your phone into a wallet. You can use Phyre to easily shop anywhere with a POS and online. At the same time you can store all of your loyalty cards in the app and use them directly from your phone. Phyre also allows you to send and receive money instantly and with no fees to any app user. Install phyre now - track your spending and optimize
-your budget.
-
-Paying on POS has never been easier. To send money to your bank account or a friend is everyday task  for Phyre.
+Phyre is a _digital wallet_ app for iOS devices, it turns your phone into a wallet. 
 
 Some of the basic Phyre functions are:
-1. Pay on POS
-2. Instantly send money to a friend.
+1. Pay contactless with your phone, instead of a bank card.
+2. Instantly send money with no fees within the pyre network.
 3. Transfer money to bank accounts.
-4. Store your loyalty cards in the phone.
-5. Read the last offers which every store has.
+4. Use your loyalty cards through your phone.
+5. Pay securely online with free virtual Mastercard.
 
-Note: There are no hidden fees.
+Phyre will save time, bank fee and help in tracking your expenses in an easy way.
+
+Note: There is no hidden fee.
       You can always get your money back.
       5* customer service
 
@@ -23,7 +20,7 @@ You can use your virtual or physical Mastercard for different operations.
 
 **Pay with your phone.** _At any contactless POS terminal anywhere. You do not even need to touch your wallet._
 
-**Get free instant notifications for every transaction.** _We will send you immediate and free notifications for all of your transactions with Phyre. You can track yo expenses in real time._
+**Get free instant notifications for every transaction.** _We will send you immediate and free notifications for all of your transactions with Phyre. You can track you expenses in real time._
 
 **Make instant money transfers.** _Select a friend from your contact list and send money whenever free._
 
