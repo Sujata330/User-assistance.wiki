@@ -20,7 +20,7 @@ You can use your virtual or physical Mastercard for different operations.
 
 **Make instant money transfers.** _Select a friend from your contact list and send money._
 
-**Make bank transfers.** _ you can transfer money to any bank account instantly._
+**Make bank transfers.** _you can transfer money to any bank account instantly._
 
 **Pay secure anywhere and withdraw cash.**_You can order your own phyre Mastercard directly from the app. Withdraw cash, go shopping and track your expenses._
 
@@ -113,8 +113,11 @@ The bank account is "DEACTIVATED" and cannot be used until it is activated again
 Below table provides short description of all the terminology used in the documents:
 
 | Terms | Description |
-
 --- | ---
+| Digital Wallet | A digital wallet is a software-based system for making contactless payments via NFC or MST technology |
+| NFC | NFC stands for “Near Field Communication” and, as the name implies, it enables short range communication between compatible devices. |
+| MST | Magnetic secure transmission is the name for mobile payment technology in which devices such as smartphones emit a signal that mimics the magnetic stripe on a traditional payment card |
+
 
 
 
