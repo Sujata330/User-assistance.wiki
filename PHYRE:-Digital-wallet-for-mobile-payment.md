@@ -81,7 +81,7 @@ Prerequisite: Unlock your Phone and Go to Phyre app.
 
 The money is sent to the selected contact.
 
-## How to add debit account
+## How to add Bank account
 
 Add bank account for on-line payment, Top-up or money transfer. You can add more than one back account and use anyone for different transactions.
 
