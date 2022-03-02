@@ -1,6 +1,6 @@
 ## INTRODUCTION
 
-Phyre is a _digital wallet_ app for iOS devices, it turns your iphone into a wallet. 
+Phyre is a _digital wallet_ app for iOS devices, it turns your iPhone into a wallet. 
 
 Some of the basic Phyre functions are:
 1. Pay contactless with your phone, instead of a bank card.
@@ -95,7 +95,7 @@ Prerequisite: Unlock your Phone and Go to Phyre app.
 The bank account is added. You can chose it for future payments. 
 In case sign in mobile number is not linked to the Bank account, result will be "no account found", you can try again or contact support.
 
-## How to de-activate the debit account
+## How to de-activate the Bank account
 
 With this option you can "de-activate" the account and it will become unavailable until you again activate it for use.
 
@@ -106,7 +106,17 @@ Prerequisite: Unlock your Phone and Go to Phyre app.
 4. Choose "Bank account" from the list.
 5. Tap on the button "DEACTIVATED".
 
-The bank account is "DEACTIVATED" and cannot be used until it is activated again
+The bank account is "DEACTIVATED" and cannot be used until it is activated again.
+
+## References
+
+Below table provides short description of all the terminology used in the documents:
+
+| Terms | Description |
+
+--- | ---
+
+
 
 ### Author: Sujata VERMA
 Date:02/03/2022
