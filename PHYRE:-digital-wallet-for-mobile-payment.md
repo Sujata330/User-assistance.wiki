@@ -1,19 +1,15 @@
 ## INTRODUCTION
 
-Phyre is a _digital wallet_ app for iOS devices, it turns your phone into a wallet. 
+Phyre is a _digital wallet_ app for iOS devices, it turns your iphone into a wallet. 
 
 Some of the basic Phyre functions are:
 1. Pay contactless with your phone, instead of a bank card.
-2. Instantly send money with no fees within the pyre network.
+2. Instantly send money with no fees within the phyre network.
 3. Transfer money to bank accounts.
 4. Use your loyalty cards through your phone.
 5. Pay securely online with free virtual Mastercard.
 
 Phyre will save time, bank fee and help in tracking your expenses in an easy way.
-
-Note: There is no hidden fee.
-      You can always get your money back.
-      5* customer service
 
 ## Money Operations
 You can use your virtual or physical Mastercard for different operations.
@@ -22,26 +18,95 @@ You can use your virtual or physical Mastercard for different operations.
 
 **Get free instant notifications for every transaction.** _We will send you immediate and free notifications for all of your transactions with Phyre. You can track you expenses in real time._
 
-**Make instant money transfers.** _Select a friend from your contact list and send money whenever free._
+**Make instant money transfers.** _Select a friend from your contact list and send money._
 
-**Make bank transfers.** _If you have a big amount of money you can transfer it to your bank account via IBAN._
+**Make bank transfers.** _ you can transfer money to any bank account instantly._
 
 **Pay secure anywhere and withdraw cash.**_You can order your own phyre Mastercard directly from the app. Withdraw cash, go shopping and track your expenses._
 
 **Shop securely online with a free virtual phyre Mastercard.** _Get your virtual card with one tap only. Use it to pay securely online._
 
-## Top Up Money
-Description: How to top-up money into your Phyre account.
+## To get started
 
-Unlock your Phone and Tap to Phyre app.
+1. Go to play store and download/install the Phyre App on your phone.
+2. Open app and allow permission to access your contacts, SMS and Location to setup the account. 
+3. Sign in with your mobile number and set fingerprint/password for authorization.
+4. Now you are ready to use the app.
 
-You can use the top up option via the Phyre app. You will find it useful when you want to charge money into your Phyre account.
+## Top-up
+
+Use the "TOP-UP" option to add credit to your Phyre account.
+
+Prerequisite: Unlock your Phone and Go to Phyre app.
+
 1. Authorize with your fingerprint/password.
 2. Tap on the "TOP UP" button.
-3. Enter a minimum of 10 BGN.
-4. Choose a card with which you want to top-up money.
-5. Tap on "Top up" button.
-The application has top up the money into your Phyre account. Now you can spend them
+3. Enter the amount you want to add.
+4. Choose "Debit from account" to top-up money.
+5. Tap on "TOP UP" button.
+
+The application has top up the money into your Phyre account. 
+
+## Transfer money to Bank account.
+
+Use Bank transfer option to transfer money to your bank account or to someone else. This is useful if the person to whom you want to send money is not on Phyre network.
+
+Prerequisite: Unlock your Phone and Go to Phyre app.
+
+1. Authorize with your fingerprint/password.
+2. Tap on "To self Account" or "To Bank"
+3. Choose from the list to which account you want to send the money or add new account if not in the list.
+4. Enter the amount you want to transfer.
+5. Enter description of payment(Optional).
+6. Choose Debit from account for money transfer.
+7. Tap on "SEND" button.
+
+The money is sent to the selected account.
+
+## Transfer money to Friend.
+
+Use "To Mobile number" option to instantly send money to a person who is in your phone contact list and who has Phyre account. 
+How to send money to a friend.
+
+Prerequisite: Unlock your Phone and Go to Phyre app.
+
+1. Authorize with your fingerprint/password.
+2. Choose someone from the "Phyre users" list.
+3. Enter the amount you want to sent.
+4. Enter description of payment(Optional).
+6. Choose Debit from account for money transfer.
+5. Tap the "SEND" button.
+
+The money is sent to the selected contact.
+
+## How to add debit account
+
+Add bank account for on-line payment, Top-up or money transfer. You can add more than one back account and use anyone for different transactions.
+
+Prerequisite: Unlock your Phone and Go to Phyre app.
+
+1. Authorize with your fingerprint/password.
+2. Go to My account, Click on payment method.
+3. Select add a new bank account.
+4. Select bank name, this will automatically display the bank account details linked to your sign in mobile number.
+5. You can select the account and "ACTIVATE" it.
+
+
+The bank account is added. You can chose it for future payments. 
+In case sign in mobile number is not linked to the Bank account, result will be "no account found", you can try again or contact support.
+
+## How to de-activate the debit account
+
+With this option you can "de-activate" the account and it will become unavailable until you again activate it for use.
+
+Prerequisite: Unlock your Phone and Go to Phyre app.
+
+1. Authorize with your fingerprint/password.
+2. Go to My account, Click on payment method.
+4. Choose "Bank account" from the list.
+5. Tap on the button "DEACTIVATED".
+
+The bank account is "DEACTIVATED" and cannot be used until it is activated again
 
 ### Author: Sujata VERMA
 Date:02/03/2022
