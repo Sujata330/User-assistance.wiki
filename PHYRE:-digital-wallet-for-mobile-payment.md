@@ -28,9 +28,11 @@ You can use your virtual or physical Mastercard for different operations.
 
 ## To get started
 
-1. Go to play store and download/install the Phyre App on your phone.
+Prerequisite: Unlock your Phone and Go to play store.
+
+1. download/install the Phyre App on your phone.
 2. Open app and allow permission to access your contacts, SMS and Location to setup the account. 
-3. Sign in with your mobile number and set fingerprint/password for authorization.
+3. Sign in with your mobile number.
 4. Now you are ready to use the app.
 
 ## Top-up
