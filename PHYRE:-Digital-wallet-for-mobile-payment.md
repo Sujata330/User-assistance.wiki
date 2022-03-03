@@ -46,7 +46,7 @@ Unlock your Phone and Go to Phyre app.
 4. Select bank name, this will automatically display the bank account details linked to your sign in mobile number.
 5. To activate, Select the account and "ACTIVATE" it.
 
-The bank account will appear in the payment method.
+The bank account appears in the payment method.
 
 In case, sign in mobile number is not linked to the selected bank name, result will be "no account found".
 
@@ -62,7 +62,7 @@ Unlock your Phone and Go to Phyre app.
 4. Choose "Debit from account" to top-up money.
 5. Tap on "Proceed to "TOPUP" button.
 
-Balance will appear in your Phyre account. 
+Entered amount appears in your Phyre account. 
 
 ## Transfer money to Bank account
 
@@ -78,7 +78,7 @@ Unlock your Phone and Go to Phyre app.
 6. Choose "Debit from account" for money transfer.
 7. Tap "SEND" button.
 
-The money will get transferred to the selected account.
+You will get message "Transaction successful" or "Transaction failed". Incase, transaction fails try again later.
 
 ## Transfer money to Friend.
 
@@ -93,7 +93,7 @@ Unlock your Phone and Go to Phyre app.
 6. Choose Debit from account for money transfer.
 5. Tap the "SEND" button.
 
-The money will get transferred to the selected contact.
+You will get message "Transaction successful" or "Transaction failed". Incase, transaction fails try again later.
 
 ## De-activate the Bank account
 
