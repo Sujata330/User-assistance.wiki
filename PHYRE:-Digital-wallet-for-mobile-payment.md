@@ -1,3 +1,13 @@
+## Table of Content
+1. [Introduction](#Introduction)
+2. [To get started](#To-get-started)
+3. [Add bank account](#Add-bank-account)
+4. [Top-up](#Top-up)
+5. [Transfer money to Bank account](#Transfer-money-to-Bank-account)
+6. [Transfer money to Friend](#Transfer-money-to-Friend)
+7. [De-activate the Bank account](#De-activate-the-Bank-account)
+8. [References](#References)
+
 ## INTRODUCTION
 
 ![](https://github.com/Sujata330/User-assistance/blob/main/Phyre.png)
@@ -23,7 +33,7 @@ Unlock your Phone and Go to play store.
 
 Now you are ready to use the app.
 
-## How to add Bank account
+## Add Bank account
 
 Add bank account for on-line payment, Top-up or money transfer. You can add more than one back account and use anyone for different transactions.
 
@@ -53,11 +63,11 @@ Unlock your Phone and Go to Phyre app.
 
 The application has top up the money into your Phyre account. 
 
-## Transfer money to Bank account.
+## Transfer money to Bank account
 
 Use Bank transfer option to transfer money to your bank account or to someone else. This is useful if the person to whom you want to send money is not on Phyre network.
 
-Prerequisite: Unlock your Phone and Go to Phyre app.
+Unlock your Phone and Go to Phyre app.
 
 1. Authorize with your fingerprint/password.
 2. Tap on "To self Account" or "To Bank"
@@ -85,7 +95,7 @@ Unlock your Phone and Go to Phyre app.
 
 The money is sent to the selected contact.
 
-## How to de-activate the Bank account
+## De-activate the Bank account
 
 With this option you can "de-activate" the account and it will become unavailable until you again activate it for use.
 
