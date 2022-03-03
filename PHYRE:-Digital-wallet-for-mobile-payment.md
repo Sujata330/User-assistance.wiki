@@ -1,12 +1,13 @@
 ## Table of Content
 1. [Introduction](#Introduction)
-2. [To get started](#To-get-started)
-3. [Add bank account](#Add-bank-account)
-4. [Top-up](#Top-up)
-5. [Transfer money to Bank account](#Transfer-money-to-Bank-account)
-6. [Transfer money to Friend](#Transfer-money-to-Friend)
-7. [De-activate the Bank account](#De-activate-the-Bank-account)
-8. [Glossary](#Glossary)
+2. [To get started](#How-to-get-started)
+3. [Tasks](#Tasks)
+   .3.1.[Add bank account](#How-to-add-bank-account)
+   * 3.2 [Top-up](#Top-up)
+   * 3.3 [Transfer money to Bank account](#Transfer-money-to-Bank-account)
+   * 3.4 [Transfer money to Friend](#Transfer-money-to-Friend)
+   * 3.5 [De-activate the Bank account](#De-activate-the-Bank-account)
+4. [Glossary](#Glossary)
 
 ## INTRODUCTION
 
@@ -33,8 +34,8 @@ Unlock your Phone and Go to play store.
 3. To Sign in, use your mobile number.
 
 You are ready to use the app.
-
-## Add Bank account
+## TASKS:
+### Add Bank account
 
 Add bank account for on-line payment, Top-up or money transfer. Multiple payment account can be added.
 
@@ -50,7 +51,7 @@ The bank account appears in the payment method.
 
 In case, sign in mobile number is not linked to the selected bank name, result will be "no account found".
 
-## Top-up 
+### Top-up 
 
 Use the "TOP-UP" button to add credit to your Phyre account.
 
@@ -64,7 +65,7 @@ Unlock your Phone and Go to Phyre app.
 
 Entered amount appears in your Phyre account. 
 
-## Transfer money to Bank account
+### Transfer money to Bank account
 
 Use Bank transfer option to transfer money to your bank account or to someone else. This is used if the person to whom you want to send money is not on the Phyre network.
 
@@ -80,7 +81,7 @@ Unlock your Phone and Go to Phyre app.
 
 You will get message "Transaction successful" or "Transaction failed". Incase, transaction fails try again later.
 
-## Transfer money to Friend.
+### Transfer money to Friend.
 
 Use "To Mobile number" option to instantly send money to a contact and has Phyre account. 
 
@@ -95,7 +96,7 @@ Unlock your Phone and Go to Phyre app.
 
 You will get message "Transaction successful" or "Transaction failed". Incase, transaction fails try again later.
 
-## De-activate the Bank account
+### De-activate the Bank account
 
 With this option you can "de-activate" the account and it will become unavailable until again activated for use.
 
