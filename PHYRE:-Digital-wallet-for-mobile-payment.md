@@ -52,7 +52,7 @@ The bank account is added. You can chose it for future payments.
 
 In case, sign in mobile number is not linked to the Bank account, result will be "no account found".
 
-## Top-up
+## Top-up ![](https://github.com/Sujata330/User-assistance/blob/main/top-up.PNG)
 
 Use the "TOP-UP" option to add credit to your Phyre account.
 
