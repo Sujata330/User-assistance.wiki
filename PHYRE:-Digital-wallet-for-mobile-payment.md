@@ -14,7 +14,7 @@ Some of the basic Phyre functions are:
 Phyre will save time, bank fees and help in tracking your expenses in an easy way.
 
 ## Money Operations
-You can use your virtual or physical Mastercard for different operations.
+You can use Phyre for different operations.
 
 **Pay with your phone.** _At any contactless POS terminal anywhere. You do not even need to touch your wallet._
 
