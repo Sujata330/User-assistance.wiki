@@ -15,11 +15,11 @@
 Phyre is a free _digital wallet_ app for iOS devices, it turns your iPhone into a wallet. 
 
 Some of the basic Phyre functions are:
-1. Pay contactless with your phone, instead of a bank card.
-2. Instantly send money with no fees within the phyre network.
-3. Transfer money to bank accounts.
-4. Use your loyalty cards through your phone.
-5. Pay securely online with free virtual Mastercard.
+* Pay contactless with your phone, instead of a bank card.
+* Instantly send money with no fees within the phyre network.
+* Transfer money to bank accounts.
+* Use your loyalty cards through your phone.
+* Pay securely online with free virtual Mastercard.
 
 Phyre will save time, bank fees and help in tracking your expenses in an easy way.
 
