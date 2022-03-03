@@ -33,9 +33,11 @@ You can use your virtual or physical Mastercard for different operations.
 Prerequisite: Unlock your Phone and Go to play store.
 
 1. download/install the Phyre App on your phone.
-2. Open app and allow permission to access your contacts, SMS and Location to setup the account. 
+2. Open app and allow permission to access your contacts, SMS and location to setup the account. 
 3. Sign in with your mobile number.
-4. Now you are ready to use the app.
+
+Now you are ready to use the app.
+
 ## How to add Bank account
 
 Add bank account for on-line payment, Top-up or money transfer. You can add more than one back account and use anyone for different transactions.
