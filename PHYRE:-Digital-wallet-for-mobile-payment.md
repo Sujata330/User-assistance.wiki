@@ -34,6 +34,21 @@ Prerequisite: Unlock your Phone and Go to play store.
 2. Open app and allow permission to access your contacts, SMS and Location to setup the account. 
 3. Sign in with your mobile number.
 4. Now you are ready to use the app.
+## How to add Bank account
+
+Add bank account for on-line payment, Top-up or money transfer. You can add more than one back account and use anyone for different transactions.
+
+Prerequisite: Unlock your Phone and Go to Phyre app.
+
+1. Authorize with your fingerprint/password.
+2. Go to My account, Click on payment method.
+3. Select add a new bank account.
+4. Select bank name, this will automatically display the bank account details linked to your sign in mobile number.
+5. You can select the account and "ACTIVATE" it.
+
+The bank account is added. You can chose it for future payments. 
+
+In case, sign in mobile number is not linked to the Bank account, result will be "no account found".
 
 ## Top-up
 
@@ -81,21 +96,7 @@ Prerequisite: Unlock your Phone and Go to Phyre app.
 
 The money is sent to the selected contact.
 
-## How to add Bank account
 
-Add bank account for on-line payment, Top-up or money transfer. You can add more than one back account and use anyone for different transactions.
-
-Prerequisite: Unlock your Phone and Go to Phyre app.
-
-1. Authorize with your fingerprint/password.
-2. Go to My account, Click on payment method.
-3. Select add a new bank account.
-4. Select bank name, this will automatically display the bank account details linked to your sign in mobile number.
-5. You can select the account and "ACTIVATE" it.
-
-
-The bank account is added. You can chose it for future payments. 
-In case sign in mobile number is not linked to the Bank account, result will be "no account found", you can try again or contact support.
 
 ## How to de-activate the Bank account
 
