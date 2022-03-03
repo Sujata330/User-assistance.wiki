@@ -13,21 +13,6 @@ Some of the basic Phyre functions are:
 
 Phyre will save time, bank fees and help in tracking your expenses in an easy way.
 
-## Money Operations
-You can use Phyre for different operations.
-
-**Pay with your phone.** _At any contactless POS terminal anywhere. You do not even need to touch your wallet._
-
-**Get free instant notifications for every transaction.** _We will send you immediate and free notifications for all of your transactions with Phyre. You can track you expenses in real time._
-
-**Make instant money transfers.** _Select a friend from your contact list and send money._
-
-**Make bank transfers.** _you can transfer money to any bank account instantly._
-
-**Pay secure anywhere and withdraw cash.**_You can order your own phyre Mastercard directly from the app. Withdraw cash, go shopping and track your expenses._
-
-**Shop securely online with a free virtual phyre Mastercard.** _Get your virtual card with one tap only. Use it to pay securely online._
-
 ## To get started
 
 Prerequisite: Unlock your Phone and Go to play store.
