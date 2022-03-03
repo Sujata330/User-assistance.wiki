@@ -107,3 +107,5 @@ Below table provides short description of all the terminology used in the docume
 | Digital Wallet | A digital wallet is a software-based system for making contactless payments via NFC or MST technology |
 | NFC | NFC stands for “Near Field Communication” and, as the name implies, it enables short range communication between compatible devices. |
 | MST | Magnetic secure transmission is the name for mobile payment technology in which devices such as smartphones emit a signal that mimics the magnetic stripe on a traditional payment card |
+
+For queries mail to: [vermasujata330@gmail.com](mailto:vermasujata330@gmail.com)
