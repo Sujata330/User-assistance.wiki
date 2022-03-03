@@ -6,7 +6,7 @@
 5. [Transfer money to Bank account](#Transfer-money-to-Bank-account)
 6. [Transfer money to Friend](#Transfer-money-to-Friend)
 7. [De-activate the Bank account](#De-activate-the-Bank-account)
-8. [References](#References)
+8. [Glossary](#Glossary)
 
 ## INTRODUCTION
 
