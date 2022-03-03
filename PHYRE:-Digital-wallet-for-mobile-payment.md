@@ -108,7 +108,7 @@ Unlock your Phone and Go to Phyre app.
 
 The bank account will get "DEACTIVATED".
 
-## References
+## Glossary
 
 Below table provides short description of all the terminology used in the documents:
 
