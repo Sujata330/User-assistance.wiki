@@ -1,6 +1,6 @@
 ## INTRODUCTION
 
-Phyre is a _digital wallet_ app for iOS devices, it turns your iPhone into a wallet. 
+![](https://github.com/Sujata330/User-assistance/blob/main/Phyre.png)Phyre is a _digital wallet_ app for iOS devices, it turns your iPhone into a wallet. 
 
 Some of the basic Phyre functions are:
 1. Pay contactless with your phone, instead of a bank card.
