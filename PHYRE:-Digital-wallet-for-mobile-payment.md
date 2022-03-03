@@ -28,7 +28,7 @@ Phyre will save time, bank fees and help in tracking your expenses in an easy wa
 Unlock your Phone and Go to play store.
 
 1. Download/install the Phyre App on your phone.
-2. Open app and allow permission to access your contacts, SMS and location to setup the account. 
+2. Open app, allow permission to access your contacts, SMS and location to setup the account. 
 3. Sign in with your mobile number.
 
 Now you are ready to use the app.
@@ -43,15 +43,15 @@ Unlock your Phone and Go to Phyre app.
 2. Go to My account, Click on payment method.
 3. Select add a new bank account.
 4. Select bank name, this will automatically display the bank account details linked to your sign in mobile number.
-5. You can select the account and "ACTIVATE" it.
+5. Select the account and "ACTIVATE" it.
 
-The bank account is added. You can chose it for future payments. 
+The bank account will be added in the payment method.
 
-In case, sign in mobile number is not linked to the Bank account, result will be "no account found".
+In case, sign in mobile number is not linked to the selected bank name, result will be "no account found".
 
 ## Top-up 
 
-Use the "TOP-UP" option to add credit to your Phyre account.
+Use the "TOP-UP" button to add credit to your Phyre account.
 
 Unlock your Phone and Go to Phyre app.
 
@@ -61,11 +61,11 @@ Unlock your Phone and Go to Phyre app.
 4. Choose "Debit from account" to top-up money.
 5. Tap on "TOP UP" button.
 
-The application has top up the money into your Phyre account. 
+Balance will appear in your Phyre account. 
 
 ## Transfer money to Bank account
 
-Use Bank transfer option to transfer money to your bank account or to someone else. This is useful if the person to whom you want to send money is not on Phyre network.
+Use Bank transfer option to transfer money to your bank account or to someone else. This is used if the person to whom you want to send money is not on the Phyre network.
 
 Unlock your Phone and Go to Phyre app.
 
@@ -74,39 +74,38 @@ Unlock your Phone and Go to Phyre app.
 3. Choose from the list to which account you want to send the money or add new account if not in the list.
 4. Enter the amount you want to transfer.
 5. Enter description of payment(Optional).
-6. Choose Debit from account for money transfer.
-7. Tap on "SEND" button.
+6. Choose "Debit from account" for money transfer.
+7. Tap "SEND" button.
 
-The money is sent to the selected account.
+The money will be sent to the selected account.
 
 ## Transfer money to Friend.
 
-Use "To Mobile number" option to instantly send money to a person who is in your phone contact list and who has Phyre account. 
-How to send money to a friend.
+Use "To Mobile number" option to instantly send money to a contact and has Phyre account. 
 
 Unlock your Phone and Go to Phyre app.
 
 1. Authorize with your fingerprint/password.
-2. Choose someone from the "Phyre users" list.
+2. Choose contact from the "Phyre users" list.
 3. Enter the amount you want to sent.
 4. Enter description of payment(Optional).
 6. Choose Debit from account for money transfer.
 5. Tap the "SEND" button.
 
-The money is sent to the selected contact.
+The money will be sent to the selected contact.
 
 ## De-activate the Bank account
 
-With this option you can "de-activate" the account and it will become unavailable until you again activate it for use.
+With this option you can "de-activate" the account and it will become unavailable until again activated for use.
 
 Unlock your Phone and Go to Phyre app.
 
 1. Authorize with your fingerprint/password.
 2. Go to My account, Click on payment method.
 4. Choose "Bank account" from the list.
-5. Tap on the button "DEACTIVATED".
+5. Tap "DEACTIVATED" button.
 
-The bank account is "DEACTIVATED" and cannot be used until it is activated again.
+The bank account will be "DEACTIVATED".
 
 ## References
 
