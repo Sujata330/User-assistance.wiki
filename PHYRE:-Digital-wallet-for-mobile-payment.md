@@ -27,7 +27,7 @@ Phyre will save time, bank fees and help in tracking your expenses in an easy wa
 
 Unlock your Phone and Go to play store.
 
-1. download/install the Phyre App on your phone.
+1. Download/install the Phyre App on your phone.
 2. Open app and allow permission to access your contacts, SMS and location to setup the account. 
 3. Sign in with your mobile number.
 
